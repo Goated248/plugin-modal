@@ -1,0 +1,29 @@
+{
+  "name": "ocp-plugin-modal",
+  "version": "1.0.2",
+  "description": "React plugin to create and manage modals",
+  "main": "dist/Modal.js",
+  "module": "dist/Modal.mjs",
+  "types": "dist/Modal.d.ts",
+  "style": "dist/Modal.css",
+  "files": ["dist","dist/Modal.css"],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build:css": "sass src/Modal.scss dist/Modal.css",
+    "build:ts": "tsup src/Modal.tsx --dts --format esm,cjs --out-dir dist",
+    "build": "npm run build:css && npm run build:ts"
+  },
+  "author": "Goated248",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=17 || >=18 || >=19",
+    "react-dom": ">=17 || >=18 || >=19"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "sass": "^1.89.2",
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.3"
+  }
+}
