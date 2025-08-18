@@ -12,7 +12,7 @@ yarn add ocp-plugin-modal
 # Utilisation
     Une fois le plugin installé, importez-le dans le fichier où vous souhaitez l'utiliser :
 
-        import Modal from 'OCPplugin-Modal';
+        import Modal from 'ocp-plugin-modal';
         import { useState } from 'react';
 
     Pour utiliser le plugin, vous devez créer un state React (useState) pour suivre si la modale est ouverte ou fermée :

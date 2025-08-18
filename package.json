@@ -1,6 +1,6 @@
 {
   "name": "ocp-plugin-modal",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "React plugin to create and manage modals",
   "main": "dist/Modal.js",
   "module": "dist/Modal.mjs",
@@ -15,6 +15,13 @@
   },
   "author": "Goated248",
   "license": "MIT",
+  "keywords": [
+    "react",
+    "modal",
+    "component",
+    "plugin",
+    "ui"
+  ],
   "peerDependencies": {
     "react": ">=17 || >=18 || >=19",
     "react-dom": ">=17 || >=18 || >=19"
@@ -26,4 +33,5 @@
     "tsup": "^8.5.0",
     "typescript": "^5.8.3"
   }
+
 }
